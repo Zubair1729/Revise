@@ -1,1 +1,2 @@
 This is the revise textAdded next line
+\n  NEw line
